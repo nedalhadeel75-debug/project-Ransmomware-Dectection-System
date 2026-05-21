@@ -1,0 +1,501 @@
+2026-05-09 14:58:21 [INFO] === Ransomware Detection System starting ===
+2026-05-09 14:58:36 [INFO] Monitoring started -> C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004_renamed_6_renamed_16.txt.locked
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004_renamed_6_renamed_16.txt.locked
+2026-05-09 14:58:47 [INFO] RENAMED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004_renamed_6_renamed_16.txt.locked -> C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004_renamed_6_renamed_16.txt
+2026-05-09 14:58:47 [INFO] RESTORE protected file: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004_renamed_6_renamed_16.txt
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004_renamed_6_renamed_16.txt.locked.demo_meta.json
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007.txt.locked
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007.txt.locked
+2026-05-09 14:58:47 [INFO] RENAMED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007.txt.locked -> C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007.txt
+2026-05-09 14:58:47 [INFO] RESTORE protected file: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007.txt
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007.txt.locked.demo_meta.json
+2026-05-09 14:58:47 [WARNING] [SUSPICIOUS] Rapid delete activity detected: 2 delete events (score=35)
+2026-05-09 14:58:47 [WARNING] [SUSPICIOUS] Suspicious extension activity detected: 6 file(s) (score=35)
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007_renamed_2.txt.locked
+2026-05-09 14:58:47 [WARNING] [SUSPICIOUS] Suspicious extension activity detected: 7 file(s) (score=35)
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007_renamed_2.txt.locked
+2026-05-09 14:58:47 [WARNING] [SUSPICIOUS] High file modification rate: 6 events in 5s (score=65)
+2026-05-09 14:58:47 [WARNING] [SUSPICIOUS] Suspicious extension activity detected: 8 file(s) (score=65)
+2026-05-09 14:58:47 [INFO] RENAMED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007_renamed_2.txt.locked -> C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007_renamed_2.txt
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Mass rename pattern detected: 3 rename events (score=86)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 9 file(s) (score=86)
+2026-05-09 14:58:47 [INFO] RESTORE protected file: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007_renamed_2.txt
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007_renamed_2.txt.locked.demo_meta.json
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 3 delete events (score=91)
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt.locked.demo_meta.json.locked
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] High file modification rate: 7 events in 5s (score=96)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 10 file(s) (score=96)
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt.locked.demo_meta.json.locked
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] High file modification rate: 8 events in 5s (score=96)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 11 file(s) (score=96)
+2026-05-09 14:58:47 [INFO] RESTORE protected file: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt.locked.demo_meta.json
+2026-05-09 14:58:47 [INFO] RENAMED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt.locked.demo_meta.json.locked -> C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt.locked.demo_meta.json
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Mass rename pattern detected: 4 rename events (score=100)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 12 file(s) (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt.locked.demo_meta.json.locked.demo_meta.json
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 4 delete events (score=100)
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010_renamed_4.txt.locked
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] High file modification rate: 9 events in 5s (score=100)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 13 file(s) (score=100)
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010_renamed_4.txt.locked
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] High file modification rate: 10 events in 5s (score=100)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 14 file(s) (score=100)
+2026-05-09 14:58:47 [INFO] RENAMED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010_renamed_4.txt.locked -> C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010_renamed_4.txt
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Mass rename pattern detected: 5 rename events (score=100)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 15 file(s) (score=100)
+2026-05-09 14:58:47 [INFO] RESTORE protected file: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010_renamed_4.txt
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010_renamed_4.txt.locked.demo_meta.json
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 5 delete events (score=100)
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt.locked.demo_meta.json.locked.demo_meta_renamed_12.json.locked
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] High file modification rate: 11 events in 5s (score=100)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 16 file(s) (score=100)
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt.locked.demo_meta.json.locked.demo_meta_renamed_12.json.locked
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] High file modification rate: 12 events in 5s (score=100)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 17 file(s) (score=100)
+2026-05-09 14:58:47 [INFO] RENAMED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt.locked.demo_meta.json.locked.demo_meta_renamed_12.json.locked -> C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt.locked.demo_meta.json.locked.demo_meta_renamed_12.json
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Mass rename pattern detected: 6 rename events (score=100)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 18 file(s) (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt.locked.demo_meta.json.locked.demo_meta_renamed_12.json.locked.demo_meta.json
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 6 delete events (score=100)
+2026-05-09 14:58:47 [INFO] RESTORE protected file: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt.locked.demo_meta.json.locked.demo_meta_renamed_12.json
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt.locked.demo_meta.json.locked
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] High file modification rate: 13 events in 5s (score=100)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 19 file(s) (score=100)
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt.locked.demo_meta.json.locked
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] High file modification rate: 14 events in 5s (score=100)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 20 file(s) (score=100)
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt.locked.demo_meta.json.locked
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] High file modification rate: 15 events in 5s (score=100)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 21 file(s) (score=100)
+2026-05-09 14:58:47 [INFO] RENAMED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt.locked.demo_meta.json.locked -> C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt.locked.demo_meta.json
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Mass rename pattern detected: 7 rename events (score=100)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 22 file(s) (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt.locked.demo_meta.json.locked.demo_meta.json
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 7 delete events (score=100)
+2026-05-09 14:58:47 [INFO] RESTORE protected file: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt.locked.demo_meta.json
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_003.txt.locked
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] High file modification rate: 16 events in 5s (score=100)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 23 file(s) (score=100)
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_003.txt.locked
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] High file modification rate: 17 events in 5s (score=100)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 24 file(s) (score=100)
+2026-05-09 14:58:47 [INFO] RENAMED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_003.txt.locked -> C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_003.txt
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Mass rename pattern detected: 8 rename events (score=100)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 25 file(s) (score=100)
+2026-05-09 14:58:47 [INFO] RESTORE protected file: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_003.txt
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_003.txt.locked.demo_meta.json
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 8 delete events (score=100)
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_015.txt.locked
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] High file modification rate: 18 events in 5s (score=100)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 26 file(s) (score=100)
+2026-05-09 14:58:47 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_015.txt.locked
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] High file modification rate: 19 events in 5s (score=100)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 27 file(s) (score=100)
+2026-05-09 14:58:47 [INFO] RENAMED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_015.txt.locked -> C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_015_restored_1.txt
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Mass rename pattern detected: 9 rename events (score=100)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 28 file(s) (score=100)
+2026-05-09 14:58:47 [INFO] RESTORE protected file: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_015_restored_1.txt
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_015.txt.locked.demo_meta.json
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 9 delete events (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_001.txt
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 10 delete events (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_002.txt
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 11 delete events (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_002_renamed_10_renamed_6.txt
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 12 delete events (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_002_renamed_2_renamed_6.txt
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 13 delete events (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_003_renamed_16.txt
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 14 delete events (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_003_renamed_2_renamed_14.txt
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 15 delete events (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_003_renamed_6.txt
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 16 delete events (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004.txt
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 17 delete events (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004.txt.locked
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 18 delete events (score=100)
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 29 file(s) (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004.txt.locked.demo_meta_renamed_14.json
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 19 delete events (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004_renamed_6_renamed_16.txt
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 20 delete events (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_005.txt
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 21 delete events (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_005_renamed_4_renamed_4.txt
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 22 delete events (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_006.txt
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 23 delete events (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_006_renamed_8_1.txt
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 24 delete events (score=100)
+2026-05-09 14:58:47 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_006_renamed_8_renamed_14.txt
+2026-05-09 14:58:47 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 25 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 26 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007_renamed_2.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 27 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_008_renamed_10_renamed_12.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 28 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_009.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 29 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_009_renamed_12_renamed_16.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 30 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 31 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt.locked
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 32 delete events (score=100)
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 30 file(s) (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt.locked.demo_meta.json
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 33 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010_renamed_4.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 34 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_011.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 35 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_011_renamed_8.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 36 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_012.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 37 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_013.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 38 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 39 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt.locked
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 40 delete events (score=100)
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 31 file(s) (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt.locked.demo_meta.json.locked
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 41 delete events (score=100)
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 32 file(s) (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt.locked.demo_meta.json.locked.demo_meta_renamed_12.json
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 42 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt.locked
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 43 delete events (score=100)
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 33 file(s) (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt.locked.demo_meta.json
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 44 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_016_renamed_2_renamed_16.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 45 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_016_renamed_8.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 46 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\READ_ME_DEMO_NOTE.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 47 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\READ_ME_DEMO_NOTE_renamed_10_renamed_10.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 48 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_003.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 49 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_009.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 50 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_009.txt.locked
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 51 delete events (score=100)
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 34 file(s) (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_009.txt.locked.demo_meta.json.locked
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 52 delete events (score=100)
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Suspicious extension activity detected: 35 file(s) (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_009.txt.locked.demo_meta.json.locked.demo_meta_renamed_4.json
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 53 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_012.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 54 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_015.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 55 delete events (score=100)
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_015.txt.locked.demo_meta.json.locked.demo_meta.json
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 56 delete events (score=100)
+2026-05-09 14:58:48 [INFO] Sandbox reset complete. Removed 48 files from C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox
+2026-05-09 14:58:48 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\temp_medium_015_restored_1.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Rapid delete activity detected: 57 delete events (score=100)
+2026-05-09 14:58:48 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_001.txt
+2026-05-09 14:58:48 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_001.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] High file modification rate: 20 events in 5s (score=100)
+2026-05-09 14:58:48 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_002.txt
+2026-05-09 14:58:48 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_002.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] High file modification rate: 21 events in 5s (score=100)
+2026-05-09 14:58:48 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_002.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] High file modification rate: 22 events in 5s (score=100)
+2026-05-09 14:58:48 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_003.txt
+2026-05-09 14:58:48 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_003.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] High file modification rate: 23 events in 5s (score=100)
+2026-05-09 14:58:48 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Burst file creation detected: 4 files in 5s (score=100)
+2026-05-09 14:58:48 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] High file modification rate: 24 events in 5s (score=100)
+2026-05-09 14:58:48 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_005.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Burst file creation detected: 5 files in 5s (score=100)
+2026-05-09 14:58:48 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_005.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] High file modification rate: 25 events in 5s (score=100)
+2026-05-09 14:58:48 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_006.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Burst file creation detected: 6 files in 5s (score=100)
+2026-05-09 14:58:48 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_006.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] High file modification rate: 26 events in 5s (score=100)
+2026-05-09 14:58:48 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Burst file creation detected: 7 files in 5s (score=100)
+2026-05-09 14:58:48 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] High file modification rate: 27 events in 5s (score=100)
+2026-05-09 14:58:48 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_008.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Burst file creation detected: 8 files in 5s (score=100)
+2026-05-09 14:58:48 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_008.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] High file modification rate: 28 events in 5s (score=100)
+2026-05-09 14:58:48 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_009.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Burst file creation detected: 9 files in 5s (score=100)
+2026-05-09 14:58:48 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_009.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] High file modification rate: 29 events in 5s (score=100)
+2026-05-09 14:58:48 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Burst file creation detected: 10 files in 5s (score=100)
+2026-05-09 14:58:48 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] High file modification rate: 30 events in 5s (score=100)
+2026-05-09 14:58:48 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_011.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Burst file creation detected: 11 files in 5s (score=100)
+2026-05-09 14:58:48 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_011.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] High file modification rate: 31 events in 5s (score=100)
+2026-05-09 14:58:48 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_012.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Burst file creation detected: 12 files in 5s (score=100)
+2026-05-09 14:58:48 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_012.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] High file modification rate: 32 events in 5s (score=100)
+2026-05-09 14:58:48 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_013.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Burst file creation detected: 13 files in 5s (score=100)
+2026-05-09 14:58:48 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_013.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] High file modification rate: 33 events in 5s (score=100)
+2026-05-09 14:58:48 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Burst file creation detected: 14 files in 5s (score=100)
+2026-05-09 14:58:48 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] High file modification rate: 34 events in 5s (score=100)
+2026-05-09 14:58:48 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] Burst file creation detected: 15 files in 5s (score=100)
+2026-05-09 14:58:48 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] High file modification rate: 35 events in 5s (score=100)
+2026-05-09 14:58:48 [INFO] Sandbox prepared with 15 files at C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox
+2026-05-09 14:58:48 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt
+2026-05-09 14:58:48 [WARNING] [ATTACK-LIKE] High file modification rate: 36 events in 5s (score=100)
+2026-05-09 14:58:53 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt
+2026-05-09 14:58:53 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_008.txt
+2026-05-09 14:58:53 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007.txt
+2026-05-09 14:58:53 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_003.txt
+2026-05-09 14:58:53 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt
+2026-05-09 14:58:53 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_013.txt
+2026-05-09 14:58:54 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_012.txt
+2026-05-09 14:58:54 [WARNING] [SUSPICIOUS] High file modification rate: 7 events in 5s (score=35)
+2026-05-09 14:58:54 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_011.txt
+2026-05-09 14:58:54 [WARNING] [SUSPICIOUS] High file modification rate: 8 events in 5s (score=35)
+2026-05-09 14:58:54 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_006.txt
+2026-05-09 14:58:54 [WARNING] [SUSPICIOUS] High file modification rate: 9 events in 5s (score=35)
+2026-05-09 14:58:54 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt
+2026-05-09 14:58:54 [WARNING] [SUSPICIOUS] High file modification rate: 10 events in 5s (score=35)
+2026-05-09 14:58:54 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004.txt
+2026-05-09 14:58:54 [WARNING] [SUSPICIOUS] High file modification rate: 11 events in 5s (score=35)
+2026-05-09 14:58:54 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_005.txt
+2026-05-09 14:58:54 [WARNING] [SUSPICIOUS] High file modification rate: 12 events in 5s (score=35)
+2026-05-09 14:58:54 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_002.txt
+2026-05-09 14:58:54 [WARNING] [SUSPICIOUS] High file modification rate: 13 events in 5s (score=35)
+2026-05-09 14:58:54 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_001.txt
+2026-05-09 14:58:54 [WARNING] [SUSPICIOUS] High file modification rate: 14 events in 5s (score=35)
+2026-05-09 14:58:54 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_009.txt
+2026-05-09 14:58:54 [WARNING] [SUSPICIOUS] High file modification rate: 15 events in 5s (score=35)
+2026-05-09 14:59:01 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_001.txt
+2026-05-09 14:59:01 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_002.txt
+2026-05-09 14:59:01 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_003.txt
+2026-05-09 14:59:01 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004.txt
+2026-05-09 14:59:01 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_005.txt
+2026-05-09 14:59:01 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_006.txt
+2026-05-09 14:59:01 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007.txt
+2026-05-09 14:59:01 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_008.txt
+2026-05-09 14:59:01 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_009.txt
+2026-05-09 14:59:01 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt
+2026-05-09 14:59:01 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_011.txt
+2026-05-09 14:59:01 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_012.txt
+2026-05-09 14:59:01 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_013.txt
+2026-05-09 14:59:01 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt
+2026-05-09 14:59:01 [INFO] Sandbox reset complete. Removed 15 files from C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox
+2026-05-09 14:59:01 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt
+2026-05-09 14:59:01 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_001.txt
+2026-05-09 14:59:01 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_001.txt
+2026-05-09 14:59:01 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_002.txt
+2026-05-09 14:59:01 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_002.txt
+2026-05-09 14:59:01 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_003.txt
+2026-05-09 14:59:01 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_003.txt
+2026-05-09 14:59:01 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] Burst file creation detected: 4 files in 5s (score=31)
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] Rapid delete activity detected: 15 delete events (score=31)
+2026-05-09 14:59:01 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004.txt
+2026-05-09 14:59:01 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_005.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] Burst file creation detected: 5 files in 5s (score=35)
+2026-05-09 14:59:01 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_005.txt
+2026-05-09 14:59:01 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_006.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] Burst file creation detected: 6 files in 5s (score=35)
+2026-05-09 14:59:01 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_006.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] High file modification rate: 6 events in 5s (score=65)
+2026-05-09 14:59:01 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] Burst file creation detected: 7 files in 5s (score=65)
+2026-05-09 14:59:01 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] High file modification rate: 7 events in 5s (score=70)
+2026-05-09 14:59:01 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_008.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] Burst file creation detected: 8 files in 5s (score=70)
+2026-05-09 14:59:01 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_008.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] High file modification rate: 8 events in 5s (score=70)
+2026-05-09 14:59:01 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_009.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] Burst file creation detected: 9 files in 5s (score=70)
+2026-05-09 14:59:01 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_009.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] High file modification rate: 9 events in 5s (score=70)
+2026-05-09 14:59:01 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] Burst file creation detected: 10 files in 5s (score=70)
+2026-05-09 14:59:01 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] High file modification rate: 10 events in 5s (score=70)
+2026-05-09 14:59:01 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_011.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] Burst file creation detected: 11 files in 5s (score=70)
+2026-05-09 14:59:01 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_011.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] High file modification rate: 11 events in 5s (score=70)
+2026-05-09 14:59:01 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_012.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] Burst file creation detected: 12 files in 5s (score=70)
+2026-05-09 14:59:01 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_012.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] High file modification rate: 12 events in 5s (score=70)
+2026-05-09 14:59:01 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_013.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] Burst file creation detected: 13 files in 5s (score=70)
+2026-05-09 14:59:01 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_013.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] High file modification rate: 13 events in 5s (score=70)
+2026-05-09 14:59:01 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] Burst file creation detected: 14 files in 5s (score=70)
+2026-05-09 14:59:01 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] High file modification rate: 14 events in 5s (score=70)
+2026-05-09 14:59:01 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] High file modification rate: 15 events in 5s (score=70)
+2026-05-09 14:59:01 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] Burst file creation detected: 15 files in 5s (score=70)
+2026-05-09 14:59:01 [INFO] Sandbox prepared with 15 files at C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox
+2026-05-09 14:59:01 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt
+2026-05-09 14:59:01 [WARNING] [SUSPICIOUS] High file modification rate: 16 events in 5s (score=70)
+2026-05-09 14:59:04 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt
+2026-05-09 14:59:04 [WARNING] [SUSPICIOUS] High file modification rate: 17 events in 5s (score=70)
+2026-05-09 14:59:04 [WARNING] [SUSPICIOUS] Burst file creation detected: 15 files in 5s (score=70)
+2026-05-09 14:59:04 [WARNING] [SUSPICIOUS] Rapid delete activity detected: 15 delete events (score=70)
+2026-05-09 14:59:04 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt
+2026-05-09 14:59:04 [WARNING] [SUSPICIOUS] High file modification rate: 18 events in 5s (score=70)
+2026-05-09 14:59:04 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_013.txt
+2026-05-09 14:59:04 [WARNING] [SUSPICIOUS] High file modification rate: 19 events in 5s (score=70)
+2026-05-09 14:59:04 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_012.txt
+2026-05-09 14:59:04 [WARNING] [SUSPICIOUS] High file modification rate: 20 events in 5s (score=70)
+2026-05-09 14:59:04 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_011.txt
+2026-05-09 14:59:04 [WARNING] [SUSPICIOUS] High file modification rate: 21 events in 5s (score=70)
+2026-05-09 14:59:04 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt
+2026-05-09 14:59:04 [WARNING] [SUSPICIOUS] High file modification rate: 22 events in 5s (score=70)
+2026-05-09 14:59:04 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_009.txt
+2026-05-09 14:59:04 [WARNING] [SUSPICIOUS] High file modification rate: 23 events in 5s (score=70)
+2026-05-09 14:59:04 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_008.txt
+2026-05-09 14:59:04 [WARNING] [SUSPICIOUS] High file modification rate: 24 events in 5s (score=70)
+2026-05-09 14:59:04 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007.txt
+2026-05-09 14:59:04 [WARNING] [SUSPICIOUS] High file modification rate: 25 events in 5s (score=70)
+2026-05-09 14:59:04 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_005.txt
+2026-05-09 14:59:04 [WARNING] [SUSPICIOUS] High file modification rate: 26 events in 5s (score=70)
+2026-05-09 14:59:04 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_006.txt
+2026-05-09 14:59:04 [WARNING] [SUSPICIOUS] High file modification rate: 27 events in 5s (score=70)
+2026-05-09 14:59:04 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004.txt
+2026-05-09 14:59:04 [WARNING] [SUSPICIOUS] High file modification rate: 28 events in 5s (score=70)
+2026-05-09 14:59:04 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_003.txt
+2026-05-09 14:59:04 [WARNING] [SUSPICIOUS] High file modification rate: 29 events in 5s (score=70)
+2026-05-09 14:59:05 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_002.txt
+2026-05-09 14:59:05 [WARNING] [SUSPICIOUS] High file modification rate: 30 events in 5s (score=70)
+2026-05-09 14:59:05 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_001.txt
+2026-05-09 14:59:05 [WARNING] [SUSPICIOUS] High file modification rate: 31 events in 5s (score=70)
+2026-05-09 14:59:13 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_001.txt
+2026-05-09 14:59:13 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_002.txt
+2026-05-09 14:59:13 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_003.txt
+2026-05-09 14:59:13 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004.txt
+2026-05-09 14:59:13 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_005.txt
+2026-05-09 14:59:13 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_006.txt
+2026-05-09 14:59:13 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007.txt
+2026-05-09 14:59:13 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_008.txt
+2026-05-09 14:59:13 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_009.txt
+2026-05-09 14:59:13 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt
+2026-05-09 14:59:13 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_011.txt
+2026-05-09 14:59:13 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_012.txt
+2026-05-09 14:59:13 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_013.txt
+2026-05-09 14:59:13 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt
+2026-05-09 14:59:13 [INFO] Sandbox reset complete. Removed 15 files from C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox
+2026-05-09 14:59:13 [INFO] DELETED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt
+2026-05-09 14:59:13 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_001.txt
+2026-05-09 14:59:13 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_001.txt
+2026-05-09 14:59:13 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_001.txt
+2026-05-09 14:59:13 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_002.txt
+2026-05-09 14:59:13 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_002.txt
+2026-05-09 14:59:13 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_003.txt
+2026-05-09 14:59:13 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_003.txt
+2026-05-09 14:59:13 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] Burst file creation detected: 4 files in 5s (score=31)
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] Rapid delete activity detected: 15 delete events (score=31)
+2026-05-09 14:59:13 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004.txt
+2026-05-09 14:59:13 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_005.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] Burst file creation detected: 5 files in 5s (score=35)
+2026-05-09 14:59:13 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_005.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] High file modification rate: 6 events in 5s (score=65)
+2026-05-09 14:59:13 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_006.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] Burst file creation detected: 6 files in 5s (score=65)
+2026-05-09 14:59:13 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_006.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] High file modification rate: 7 events in 5s (score=70)
+2026-05-09 14:59:13 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] Burst file creation detected: 7 files in 5s (score=70)
+2026-05-09 14:59:13 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] High file modification rate: 8 events in 5s (score=70)
+2026-05-09 14:59:13 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_008.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] Burst file creation detected: 8 files in 5s (score=70)
+2026-05-09 14:59:13 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_008.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] High file modification rate: 9 events in 5s (score=70)
+2026-05-09 14:59:13 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_009.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] Burst file creation detected: 9 files in 5s (score=70)
+2026-05-09 14:59:13 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_009.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] High file modification rate: 10 events in 5s (score=70)
+2026-05-09 14:59:13 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] Burst file creation detected: 10 files in 5s (score=70)
+2026-05-09 14:59:13 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] High file modification rate: 11 events in 5s (score=70)
+2026-05-09 14:59:13 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_011.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] Burst file creation detected: 11 files in 5s (score=70)
+2026-05-09 14:59:13 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_011.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] High file modification rate: 12 events in 5s (score=70)
+2026-05-09 14:59:13 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_012.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] Burst file creation detected: 12 files in 5s (score=70)
+2026-05-09 14:59:13 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_012.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] High file modification rate: 13 events in 5s (score=70)
+2026-05-09 14:59:13 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_013.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] Burst file creation detected: 13 files in 5s (score=70)
+2026-05-09 14:59:13 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_013.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] High file modification rate: 14 events in 5s (score=70)
+2026-05-09 14:59:13 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] Burst file creation detected: 14 files in 5s (score=70)
+2026-05-09 14:59:13 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] High file modification rate: 15 events in 5s (score=70)
+2026-05-09 14:59:13 [INFO] Sandbox prepared with 15 files at C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox
+2026-05-09 14:59:13 [INFO] CREATED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] Burst file creation detected: 15 files in 5s (score=70)
+2026-05-09 14:59:13 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt
+2026-05-09 14:59:13 [WARNING] [SUSPICIOUS] High file modification rate: 16 events in 5s (score=70)
+2026-05-09 14:59:15 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_015.txt
+2026-05-09 14:59:15 [WARNING] [SUSPICIOUS] High file modification rate: 17 events in 5s (score=70)
+2026-05-09 14:59:15 [WARNING] [SUSPICIOUS] Burst file creation detected: 15 files in 5s (score=70)
+2026-05-09 14:59:15 [WARNING] [SUSPICIOUS] Rapid delete activity detected: 15 delete events (score=70)
+2026-05-09 14:59:15 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_013.txt
+2026-05-09 14:59:15 [WARNING] [SUSPICIOUS] High file modification rate: 18 events in 5s (score=70)
+2026-05-09 14:59:15 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_012.txt
+2026-05-09 14:59:15 [WARNING] [SUSPICIOUS] High file modification rate: 19 events in 5s (score=70)
+2026-05-09 14:59:15 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_011.txt
+2026-05-09 14:59:15 [WARNING] [SUSPICIOUS] High file modification rate: 20 events in 5s (score=70)
+2026-05-09 14:59:15 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_010.txt
+2026-05-09 14:59:15 [WARNING] [SUSPICIOUS] High file modification rate: 21 events in 5s (score=70)
+2026-05-09 14:59:15 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_014.txt
+2026-05-09 14:59:15 [WARNING] [SUSPICIOUS] High file modification rate: 22 events in 5s (score=70)
+2026-05-09 14:59:16 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_009.txt
+2026-05-09 14:59:16 [WARNING] [SUSPICIOUS] High file modification rate: 23 events in 5s (score=70)
+2026-05-09 14:59:16 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_007.txt
+2026-05-09 14:59:16 [WARNING] [SUSPICIOUS] High file modification rate: 24 events in 5s (score=70)
+2026-05-09 14:59:16 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_006.txt
+2026-05-09 14:59:16 [WARNING] [SUSPICIOUS] High file modification rate: 25 events in 5s (score=70)
+2026-05-09 14:59:16 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_004.txt
+2026-05-09 14:59:16 [WARNING] [SUSPICIOUS] High file modification rate: 26 events in 5s (score=70)
+2026-05-09 14:59:16 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_005.txt
+2026-05-09 14:59:16 [WARNING] [SUSPICIOUS] High file modification rate: 27 events in 5s (score=70)
+2026-05-09 14:59:16 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_003.txt
+2026-05-09 14:59:16 [WARNING] [SUSPICIOUS] High file modification rate: 28 events in 5s (score=70)
+2026-05-09 14:59:16 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_002.txt
+2026-05-09 14:59:16 [WARNING] [SUSPICIOUS] High file modification rate: 29 events in 5s (score=70)
+2026-05-09 14:59:16 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_001.txt
+2026-05-09 14:59:16 [WARNING] [SUSPICIOUS] High file modification rate: 30 events in 5s (score=70)
+2026-05-09 14:59:18 [INFO] MODIFIED: C:\Users\Asus\OneDrive\Desktop\ransomware_detection_project_demo_scenario_safe_support\sandbox\demo_file_008.txt
+2026-05-09 14:59:18 [WARNING] [SUSPICIOUS] High file modification rate: 21 events in 5s (score=55)
+2026-05-09 14:59:18 [WARNING] [SUSPICIOUS] Burst file creation detected: 6 files in 5s (score=55)
+2026-05-09 14:59:31 [INFO] Monitoring stopped.
+2026-05-09 14:59:31 [INFO] === System shutdown ===
