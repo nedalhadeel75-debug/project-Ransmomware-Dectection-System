@@ -1,4 +1,3 @@
-
 from __future__ import annotations
 import math
 import os
@@ -12,7 +11,6 @@ from core.constants import EventType, RiskLevel
 from core.event_bus import bus
 from core.logger import logger
 from monitor.file_monitor import FileEvent
- 
 @dataclass
 class Alert:
     timestamp: datetime
@@ -47,7 +45,6 @@ class BehaviorDetector:
             "real": 0,
         }
         bus.subscribe("file_event", self._on_file_event)
- 
     def _on_file_event(self, ev: FileEvent) -> None:
         now = time.time()
         with self._lock:
@@ -57,12 +54,10 @@ class BehaviorDetector:
             self._update_counts(ev)
             self._file_counter[os.path.basename(ev.path)] += 1
             self._evaluate(now)
- 
     def _prune_window(self, now: float) -> None:
         cutoff = now - config.WINDOW_SECONDS
         while self._window and self._window[0][0] < cutoff:
             self._window.popleft()
- 
     def _update_counts(self, ev: FileEvent) -> None:
         mapping = {
             EventType.CREATED: "created",
@@ -76,7 +71,6 @@ class BehaviorDetector:
         self.counts["synthetic" if ev.source == "synthetic" else "real"] += 1
         if os.path.splitext(ev.path)[1].lower() in config.SUSPICIOUS_EXTENSIONS:
             self.counts["suspicious_ext"] += 1
- 
     def _calc_entropy(self, path: str) -> float:
         try:
             with open(path, "rb") as f:
@@ -88,7 +82,6 @@ class BehaviorDetector:
             return -sum((c / total) * math.log2(c / total) for c in counts.values())
         except Exception:
             return 0.0
- 
     def _evaluate(self, now: float) -> None:
         events = [ev for _, ev in self._window]
         modifications = sum(1 for ev in events if ev.event_type == EventType.MODIFIED)
@@ -96,14 +89,11 @@ class BehaviorDetector:
         renames = sum(1 for ev in events if ev.event_type == EventType.RENAMED)
         deletions = sum(1 for ev in events if ev.event_type == EventType.DELETED)
         suspicious_ext = sum(1 for ev in events if os.path.splitext(ev.path)[1].lower() in config.SUSPICIOUS_EXTENSIONS)
- 
-        # entropy check على الملفات المعدّلة
         high_entropy_count = 0
         for _, ev in self._window:
             if ev.event_type == EventType.MODIFIED:
                 if self._calc_entropy(ev.path) > 7.0:
                     high_entropy_count += 1
- 
         score = 0
         reasons: list[str] = []
         if modifications >= config.MODIFICATION_RATE_THRESHOLD:
@@ -124,7 +114,6 @@ class BehaviorDetector:
         if high_entropy_count > 0:
             score += min(20, high_entropy_count * 8)
             reasons.append(f"High entropy detected in {high_entropy_count} modified file(s)")
- 
         score = min(score, 100)
         level = RiskLevel.SAFE
         if score > config.RISK_SUSPICIOUS[1]:
@@ -147,7 +136,6 @@ class BehaviorDetector:
             "deletions": deletions,
             "suspicious_ext": suspicious_ext,
         })
- 
     def _emit_alert_if_allowed(self, message: str, level: RiskLevel, score: int, now: float) -> None:
         last = self._last_alert_times.get(message, 0.0)
         if now - last < config.ALERT_COOLDOWN_SECONDS:
@@ -157,7 +145,6 @@ class BehaviorDetector:
         self.alerts.append(alert)
         logger.warning(f"[{level.value}] {message} (score={score})")
         bus.publish("alert", alert)
- 
     def reset(self) -> None:
         with self._lock:
             self._window.clear()
@@ -170,7 +157,6 @@ class BehaviorDetector:
             for key in self.counts:
                 self.counts[key] = 0
         bus.publish("risk_update", {"score": 0, "level": RiskLevel.SAFE.value})
- 
     def summary(self) -> dict:
         hottest = self._file_counter.most_common(10)
         return {
